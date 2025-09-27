@@ -1,0 +1,5 @@
+{
+  "name": "Vendas Porta a Porta",
+  "description": "Um aplicativo para vendedores gerenciarem seus clientes, vendas e agenda de recebimentos.",
+  "requestFramePermissions": []
+}
